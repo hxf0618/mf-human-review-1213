@@ -12,7 +12,7 @@ A one-line review of being human: no save slots, no patch notes, an eighteen-yea
 python3 main.py
 ```
 
-Design note: A one-line, two-star review of being human. Built for this bounty in one sitting, kept deliberately small and self-contained so the entry does exactly what the brief asks and nothing it does not.
+Design note: A one-line, two-star review of being human. Game language carries it — save slots, patch notes, tutorial, final boss — and the boss being a dentist appointment keeps the last beat small and true.
 
 ---
 
